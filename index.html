@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>For My Ohemaa ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="hearts-bg"></div>
+
+    <div id="login-overlay">
+        <div class="3d-card login-box">
+            <div class="card-content">
+                <h1>❤️ My Ohemaa ❤️</h1>
+                <p>Enter the magic word:</p>
+                <input type="password" id="password-input" placeholder="Password...">
+                <button onclick="checkPassword()">Unlock Gift</button>
+                <p id="error-message">Wrong password, baby!</p>
+                <div id="loading-anim" class="hidden">
+                    <div class="heart-loader"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="notebook-container" class="hidden">
+        <p class="nav-hint">(Tap Right to Flip &rarr;)</p>
+        
+        <div class="book-wrapper">
+            
+            <div class="book-cover" id="cover-page" onclick="openBook()">
+                <div class="cover-skin">
+                    <div class="gold-emboss">
+                        <h1>My Love</h1>
+                        <h2>Esther</h2>
+                        <span class="tap-badge">TAP TO OPEN</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="open-book hidden" id="opened-book" onclick="handleBookTap(event)">
+                <div class="spine-shadow"></div>
+
+                <div class="page-spread active" id="page-1">
+                    <div class="left-page full-img"><img src="photo1.jpg"></div>
+                    <div class="right-page text-content">
+                        <h3>My Dearest,</h3>
+                        <p>From the moment I met you, my world changed forever. You are my everything.</p>
+                    </div>
+                </div>
+
+                <div class="page-spread" id="page-2">
+                    <div class="left-page full-img"><img src="photo2.jpg"></div>
+                    <div class="right-page text-content">
+                        <h3>Your Smile</h3>
+                        <p>Your smile lights up my darkest days. It is my favorite sight in the world.</p>
+                    </div>
+                </div>
+
+                <div class="page-spread" id="page-3">
+                    <div class="left-page full-img"><img src="photo3.jpg"></div>
+                    <div class="right-page text-content">
+                        <h3>Our Future</h3>
+                        <p>I love the way we build our future together. With you, everything is possible.</p>
+                    </div>
+                </div>
+
+                <div class="page-spread" id="page-4">
+                    <div class="left-page full-img"><img src="photo4.jpg"></div>
+                    <div class="right-page text-content">
+                        <h3>My Peace</h3>
+                        <p>Knowing I have you by my side makes life easy. You are my safe haven.</p>
+                    </div>
+                </div>
+
+                <div class="page-spread" id="page-5">
+                    <div class="left-page full-img"><img src="photo5.jpg"></div>
+                    <div class="right-page text-content">
+                        <h3>Adventure</h3>
+                        <p>Every small moment with you feels like a big adventure. I cherish every second.</p>
+                    </div>
+                </div>
+
+                <div class="page-spread" id="page-6">
+                    <div class="left-page full-img"><img src="photo6.jpg"></div>
+                    <div class="right-page text-content">
+                        <h3>Inside & Out</h3>
+                        <p>You are beautiful inside and out. Your kindness warms my heart daily.</p>
+                    </div>
+                </div>
+
+                <div class="page-spread" id="page-7">
+                    <div class="left-page full-img"><img src="photo7.jpg"></div>
+                    <div class="right-page text-content">
+                        <h3>I Promise</h3>
+                        <p>I promise to always be there for you, to listen, and to love you unconditionally.</p>
+                    </div>
+                </div>
+
+                <div class="page-spread" id="page-8">
+                    <div class="left-page full-img"><img src="photo8.jpg"></div>
+                    <div class="right-page text-content">
+                        <h3>Thank You</h3>
+                        <p>Thank you for being you. Thank you for choosing me to be your man.</p>
+                    </div>
+                </div>
+
+                <div class="page-spread" id="page-9">
+                    <div class="left-page full-img"><img src="photo9.jpg"></div>
+                    <div class="right-page text-content">
+                        <h3>Perfect Future</h3>
+                        <p>I can't wait to see what the future holds for us. It will be perfect.</p>
+                    </div>
+                </div>
+
+                <div class="page-spread" id="page-10">
+                    <div class="left-page full-img"><img src="photo10.jpg"></div>
+                    <div class="right-page text-content">
+                        <h3>My Valentine</h3>
+                        <p>I love you more than words can say. Happy Valentine's Day, my love!</p>
+                    </div>
+                </div>
+
+                <div class="page-spread" id="page-11">
+                    <div class="left-page full-img decoration-bg">
+                        <div class="big-heart">❦</div>
+                    </div>
+                    <div class="right-page flex-center">
+                        <p style="color: #555; font-size: 1.1rem;">From the bottom of my heart your lovely</p>
+                        <h1 class="signature">Big Daddy Martin</h1>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <audio id="bg-music" loop><source src="song.mp3" type="audio/mpeg"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
